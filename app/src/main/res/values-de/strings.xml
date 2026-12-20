@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_file_btn">Dateien auswählen</string>
+    <string name="popup_non_supported_format">Dateityp wird nicht unterstützt</string>
+    <string name="popup_error">Fehler</string>
+    <string name="upload_btn">Zur NS senden</string>
+    <string name="install_file_explorer">Es ist kein Dateimanager installiert.\nBitte installiere einen, zum Beispiel Total Commander.</string>
+    <string name="ns_connected_info">NS verbunden</string>
+    <string name="notification_chan_name_usb">Gerät verbunden</string>
+    <string name="notification_chan_desc_usb">Die Benachrichtigung erscheint, wenn die NS mit dem Handy verbunden wird</string>
+    <string name="ns_not_found_in_connected">Keine NS unter den verbundenen Geräten gefunden.</string>
+    <string name="transfer_protocol">Protokoll</string>
+    <string name="transfer_transport">Übertragungsweg</string>
+    <string name="nothing_selected_message">Nichts ausgewählt</string>
+    <string name="transfers_service_stopped">Der Übertragungsdienst wurde beendet.</string>
+    <string name="interrupt_btn">Abbrechen</string>
+    <string name="navigation_drawer_open">Navigationsmenü öffnen</string>
+    <string name="navigation_drawer_close">Navigationsmenü schließen</string>
+    <string name="about_app">Über diese App</string>
+    <string name="other">Sonstiges</string>
+    <string name="one_item_for_gl_notification">Für GoldLeaf v0.5 kann nur eine Datei ausgewählt werden</string>
+    <string name="no_protocol_selected_message">Kein Protokoll ausgewählt</string>
+    <string name="title_activity_about">Über die App</string>
+    <string name="about_line_1">NS-USBloader mobile</string>
+    <string name="about_line_2">Diese Anwendung steht unter der <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPLv3</a> oder einer späteren Version.</string>
+    <string name="about_line_3">Autor: Dmitry Isaenko.</string>
+    <string name="about_line_4">Startseite: <a href="https://redrise.ru">https://redrise.ru</a>, <a href="https://github.com/developersu/ns-usbloader-mobile">https://github.com/developersu/ns-usbloader-mobile</a></string>
+    <string name="about_line_5">"Übersetzer: "</string>
+    <string name="about_line_6">Wenn dir die App nützt, freut sich der Autor über einen Stern auf der GitHub-Seite. Mehr Informationen auf der Startseite. Spenden (freiwillig):</string>
+    <string name="popup_incorrect_file">Ungültige Datei</string>
+    <string name="status_failed_to_upload">(Übertragung fehlgeschlagen)</string>
+    <string name="status_wrong_file">(Fehlerhafte NSP)</string>
+    <string name="status_uploaded">(Gesendet)</string>
+    <string name="settings">Einstellungen</string>
+    <string name="title_activity_settings">Einstellungen</string>
+    <string name="settings_phone_ip">Handy-IP</string>
+    <string name="settings_phone_port">Handy-Port</string>
+    <string name="settings_autodtct_phn_ip">Handy-IP automatisch erkennen</string>
+    <string name="unknown_protocol_error">Unbekanntes Protokoll ausgewählt (?)</string>
+    <string name="notification_transfer_in_progress">Datenübertragung läuft</string>
+    <string name="notification_chan_name_progress">Übertragung läuft</string>
+    <string name="notification_chan_desc_progress">Die Benachrichtigung zeigt den Übertragungsfortschritt an</string>
+    <string-array name="dayNightSelector">
+        <item>Systemstandard</item>
+        <item>Heller Modus</item>
+        <item>Dunkler Modus</item>
+    </string-array>
+    <string name="settings_application_settings">App-Einstellungen</string>
+    <string name="settings_app_theme">Erscheinungsbild:</string>
+    <string name="about_line_contributors">Mit Beiträgen von:</string>
+    <string name="application_needs_usb">Die App benötigt die Berechtigung, auf das USB-Gerät zuzugreifen</string>
+    <string name="application_needs_notifications">Die App benötigt die Berechtigung, Benachrichtigungen anzuzeigen</string>
+    <string name="application_needs_local_net">Die App benötigt die Berechtigung, auf Geräte im lokalen Netzwerk zuzugreifen</string>
+    <string name="rcm">RCM-Payload (Fusée Gelée)</string>
+    <string name="rcm_status_sent">Payload gesendet. Prüfe deine NS.</string>
+    <string name="rcm_err_not_supported">Dieses Gerät unterstützt keine RCM-Payload (JNI nicht verfügbar)</string>
+    <string name="rcm_err_device_id">Die RCM-Geräte-ID konnte nicht gelesen werden</string>
+    <string name="rcm_err_chunk_failed">Payload-Block %1$d konnte nicht gesendet werden</string>
+    <string name="rcm_err_interrupted">Das Senden wurde unterbrochen. Die NS muss erneut in den RCM-Modus.</string>
+    <string name="rcm_err_smash_failed">Stack-Smash fehlgeschlagen (Code %1$d)</string>
+    <string name="rcm_no_payload">Keine Payload ausgewählt</string>
+    <string name="rcm_select_payload_btn">Payload auswählen</string>
+    <string name="rcm_recents_btn">Zuletzt benutzt</string>
+    <string name="rcm_send_btn">Payload senden</string>
+    <string name="rcm_recents_dialog_title">Zuletzt benutzte Payloads</string>
+    <string name="rcm_clear_recents">Liste leeren</string>
+    <string name="rcm_no_recents">Noch keine Payloads verwendet</string>
+    <string name="rcm_err_recent_expired">Auf diese Payload-Datei kann nicht mehr zugegriffen werden. Bitte wähle sie erneut aus.</string>
+    <string name="rcm_err_no_payload_selected">Bitte zuerst eine Payload-Datei auswählen</string>
+    <string name="rcm_err_payload_size">Die Payload-Datei muss zwischen %1$d und %2$d Bytes groß sein</string>
+    <string name="settings_rcm_auto_send">RCM-Payload beim Verbinden automatisch senden</string>
+</resources>
